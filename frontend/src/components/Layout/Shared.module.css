@@ -1,0 +1,71 @@
+.metric {
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+}
+.metricLabel {
+  font-size: 11px;
+  color: var(--text-secondary);
+  margin-bottom: 5px;
+  display: flex; align-items: center; gap: 5px;
+}
+.metricLabel i { font-size: 13px; }
+.metricValue { font-size: 22px; font-weight: 600; color: var(--text-primary); line-height: 1; }
+.metricSub { font-size: 11px; color: var(--text-secondary); margin-top: 3px; }
+.metricSub.up { color: var(--green); }
+.metricSub.down { color: var(--red); }
+
+.card {
+  background: var(--bg-primary);
+  border: 0.5px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+.cardHeader {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  margin-bottom: 12px;
+}
+.cardTitle { font-size: 13px; font-weight: 500; color: var(--text-primary); }
+.cardSub { font-size: 11px; color: var(--text-secondary); margin-top: 2px; }
+
+.badge {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 2px 8px;
+  border-radius: 20px;
+  font-size: 10px; font-weight: 500;
+}
+.sActive    { background: var(--green-light); color: var(--green); }
+.sScheduled { background: var(--amber-light); color: var(--amber); }
+.sDraft     { background: var(--bg-secondary); color: var(--text-secondary); }
+.sPaused    { background: var(--red-light);   color: var(--red); }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--radius-md);
+  font-size: 12px; font-weight: 500;
+  cursor: pointer;
+  border: 0.5px solid var(--border-medium);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background 0.12s;
+}
+.btn:hover { background: var(--bg-secondary); }
+.btnPrimary { background: var(--blue); color: #fff; border-color: var(--blue); }
+.btnPrimary:hover { background: var(--blue-dark); border-color: var(--blue-dark); }
+.btnSmall { padding: 4px 8px; font-size: 11px; }
+
+.progressBar {
+  height: 5px;
+  background: var(--bg-secondary);
+  border-radius: 99px;
+  overflow: hidden;
+  width: 80px;
+}
+.progressFill {
+  height: 100%;
+  background: var(--blue);
+  border-radius: 99px;
+  transition: width 0.3s ease;
+}
